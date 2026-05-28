@@ -47,14 +47,14 @@ export default function App() {
 
           {!activeAction ? (
             <img 
-              src="/idle.png" 
+              src="./idle.png" 
               alt="Idle Avatar"
               className="h-full w-auto object-contain animate-fade-in"
             />
           ) : (
             <video 
               key={activeAction}
-              src={`/${activeAction}.mp4`} 
+              src={`./${activeAction}.mp4`} 
               autoPlay 
               playsInline
               className="h-full w-auto object-contain animate-fade-in"
