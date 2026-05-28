@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bubu-and-dudu/static/css/main.da9933fc.css",
+    "main.js": "/bubu-and-dudu/static/js/main.7ba7d286.js",
+    "static/js/453.43a2cc52.chunk.js": "/bubu-and-dudu/static/js/453.43a2cc52.chunk.js",
+    "index.html": "/bubu-and-dudu/index.html",
+    "main.da9933fc.css.map": "/bubu-and-dudu/static/css/main.da9933fc.css.map",
+    "main.7ba7d286.js.map": "/bubu-and-dudu/static/js/main.7ba7d286.js.map",
+    "453.43a2cc52.chunk.js.map": "/bubu-and-dudu/static/js/453.43a2cc52.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da9933fc.css",
+    "static/js/main.7ba7d286.js"
+  ]
+}
